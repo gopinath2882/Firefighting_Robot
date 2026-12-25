@@ -217,7 +217,7 @@ These software tools and libraries are used to interface the sensors, control th
 # 7. CIRCUIT DIAGRAM AND PIN CONFIGURATION
 
 ## 7.1 Overall Circuit Diagram
-![Circuit Diagram]([images/circuit_diagram.png](https://chatgpt.com/s/m_6b2e526199508191b5bf9e3ede407260))
+![Circuit Diagram](images/circuit_diagram.png)
 The overall circuit consists of two microcontroller-based ECUs connected through a CAN bus.
 
 ECU 1 is connected to the flame sensor and servo motor.
@@ -342,8 +342,7 @@ In this project, CAN communication is used to exchange information between the f
 
 ## 9.2 CAN Block Diagram
 
-![Overall Block Diagram]([images/block_diagram.png](https://chatgpt.com/s/m_6b2e4dcd92f0819199a7c2f1c478d452))
-
+![CAN-Based Smart Firefighting Robot Block Diagram](images/block_diagram.png)
 ## 9.3 CAN Message Frame Structure
 
 The project uses CAN 2.0A with an 11-bit identifier and a baud rate of 500 kbps.
